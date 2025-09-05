@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message for You</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #fce4ec; /* Light pink background */
+            font-family: sans-serif;
+            text-align: center;
+        }
+        .heart {
+            font-size: 10em;
+            color: #e91e63; /* Pink heart color */
+            animation: pulse 1.5s infinite;
+        }
+        .message {
+            font-size: 2em;
+            color: #e91e63;
+            margin-top: 20px;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="heart">❤️</div>
+    <div class="message">te amo cara mia</div>
+</body>
+</html>
